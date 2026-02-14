@@ -1,0 +1,260 @@
+  <!DOCTYPE html>
+  <html lang="id">
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Untuk Danisya 💖</title>
+
+  <style>
+  body{
+    margin:0;
+    font-family:Georgia,serif;
+    color:#4a2c2a;
+    overflow-x:hidden;
+    transition:background 1.8s ease;
+  }
+
+  /* BACKGROUND GELAP ROMANTIS */
+  .bg0{ background:linear-gradient(135deg,#3a0d1f,#5a0f2f,#7b143f); }
+  .bg1{ background:linear-gradient(135deg,#2d0b16,#4b0d24,#6e112f); }
+  .bg2{ background:linear-gradient(135deg,#3b0a2a,#5e0f45,#7a145c); }
+  .bg3{ background:linear-gradient(135deg,#2c0a18,#521028,#7a1c3d); }
+  .bg4{ background:linear-gradient(135deg,#1f0612,#3d0a20,#660f35); }
+
+  .wrapper{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    min-height:100vh;
+    padding:40px 0;
+  }
+
+  .content{
+    width:90%;
+    max-width:900px;
+    text-align:center;
+    padding:60px;
+    background:rgba(255,255,255,0.95);
+    border-radius:25px;
+    box-shadow:0 20px 60px rgba(0,0,0,0.4);
+    backdrop-filter:blur(18px);
+    position:relative;
+    overflow:hidden;
+  }
+
+  /* ==== HIASAN BACKGROUND ==== */
+
+  /* Blob gradasi lembut */
+  .content::before{
+    content:"";
+    position:absolute;
+    width:350px;
+    height:350px;
+    background:radial-gradient(circle,#ff99aa55,#ff4d6d00);
+    top:-100px;
+    left:-100px;
+    border-radius:50%;
+    animation:floatBlob 8s ease-in-out infinite alternate;
+  }
+
+  .content::after{
+    content:"";
+    position:absolute;
+    width:300px;
+    height:300px;
+    background:radial-gradient(circle,#ff4d6d44,#ff99aa00);
+    bottom:-100px;
+    right:-100px;
+    border-radius:50%;
+    animation:floatBlob 10s ease-in-out infinite alternate;
+  }
+
+  @keyframes floatBlob{
+    from{transform:translateY(0px);}
+    to{transform:translateY(30px);}
+  }
+
+  /* Love transparan */
+  .love{
+    position:absolute;
+    font-size:40px;
+    color:#ff4d6d20;
+    animation:floatLove 12s linear infinite;
+  }
+  .love:nth-child(1){top:20%;left:10%;}
+  .love:nth-child(2){top:60%;left:80%;}
+  .love:nth-child(3){top:75%;left:20%;}
+  .love:nth-child(4){top:35%;left:70%;}
+
+  @keyframes floatLove{
+    0%{transform:translateY(0px);}
+    50%{transform:translateY(-20px);}
+    100%{transform:translateY(0px);}
+  }
+
+  /* Sparkle */
+  .sparkle{
+    position:absolute;
+    width:6px;
+    height:6px;
+    background:#ff4d6d;
+    border-radius:50%;
+    opacity:0.3;
+    animation:blinkSpark 4s infinite alternate;
+  }
+  .sparkle:nth-child(5){top:15%;left:50%;}
+  .sparkle:nth-child(6){top:80%;left:40%;}
+  .sparkle:nth-child(7){top:45%;left:85%;}
+  .sparkle:nth-child(8){top:65%;left:15%;}
+
+  @keyframes blinkSpark{
+    from{opacity:0.1;transform:scale(1);}
+    to{opacity:0.5;transform:scale(1.8);}
+  }
+
+  .page{display:none;}
+  .active{display:block;animation:fade 1.5s ease;}
+  @keyframes fade{
+    from{opacity:0;transform:translateY(25px);}
+    to{opacity:1;transform:translateY(0);}
+  }
+
+  h1{font-size:30px;margin-bottom:20px;}
+  .glow{
+    color:#ff3366;
+    text-shadow:0 0 18px #ff99aa,0 0 35px #ff4d6d;
+  }
+  p{
+    font-size:18px;
+    line-height:2;
+    margin-bottom:20px;
+    min-height:60px;
+  }
+
+  .typing::after{
+    content:"|";
+    animation:blink 1.5s infinite;
+  }
+  @keyframes blink{
+    0%,50%,100%{opacity:1;}
+    25%,75%{opacity:0;}
+  }
+
+  button{
+    padding:12px 35px;
+    font-size:18px;
+    border-radius:30px;
+    border:none;
+    background:#ff4d6d;
+    color:white;
+    margin:15px;
+    cursor:pointer;
+    transition:0.4s;
+  }
+  button:hover{transform:scale(1.08);}
+  .no{position:absolute;}
+
+  .hiddenBtn{
+    opacity:0;
+    transform:scale(0.9);
+    pointer-events:none;
+    transition:all 2s ease;
+  }
+  .showBtn{
+    opacity:1;
+    transform:scale(1);
+    pointer-events:auto;
+  }
+
+  .page img{
+    width:250px;
+    height:250px;
+    object-fit:cover;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.5);
+    margin-top:20px;
+    opacity:0;
+    transform:scale(0.8);
+    transition:all 3.5s ease;
+  }
+  .page img.show{
+    opacity:1;
+    transform:scale(1);
+  }
+  </style>
+  </head>
+
+  <body class="bg0">
+
+  <audio id="bgMusic" loop>
+  <source src="audio/musik.mp3" type="audio/mp3">
+  </audio>
+
+  <div class="wrapper">
+  <div class="content">
+
+  <!-- HIASAN -->
+  <div class="love">❤</div>
+  <div class="love">❤</div>
+  <div class="love">❤</div>
+  <div class="love">❤</div>
+
+  <div class="sparkle"></div>
+  <div class="sparkle"></div>
+  <div class="sparkle"></div>
+  <div class="sparkle"></div>
+
+  <!-- PAGE 0 -->
+  <div class="page active" id="page0">
+  <h1 class="glow" id="introTitle"></h1>
+  <p id="introText"></p>
+  <br>
+  <button id="introBtn" class="hiddenBtn" onclick="nextPage(1)">Lanjut 💕</button>
+  </div>
+
+  <!-- PAGE 1 -->
+  <div class="page" id="page1">
+  <h1>Danisya 💕, mau menerima hadiah kecil dari pria kesayanganmu? 💝</h1>
+  <p>Hadiah sederhana yang dibuat dengan hati 💞🌷</p>
+  <div style="position:relative;height:150px;">
+  <button onclick="startStory()">Iya 💘</button>
+  <button class="no" id="noBtn">Tidak 🙈</button>
+  </div>
+  </div>
+
+  <!-- PAGE 2 -->
+  <div class="page" id="page2">
+  <h1 id="p2Title"></h1>
+  <p id="p2Text"></p>
+  <img src="images/foto1.jpg" id="img2">
+  <br>
+  <button id="btn2" class="hiddenBtn" onclick="nextPage(3)">Lanjut 💕</button>
+  </div>
+
+  <!-- PAGE 3 -->
+  <div class="page" id="page3">
+  <h1 id="p3Title"></h1>
+  <p id="p3Text"></p>
+  <img src="images/foto2.jpg" id="img3">
+  <br>
+  <button id="btn3" class="hiddenBtn" onclick="nextPage(4)">Lanjut 💕</button>
+  </div>
+
+  <!-- PAGE 4 -->
+  <div class="page" id="page4">
+  <h1 class="glow" id="p4Title"></h1>
+  <p id="p4Text"></p>
+  <p id="p4Extra"></p>
+  <img src="images/foto-kamu.jpg" id="img4">
+  <br>
+  <button id="btn4" class="hiddenBtn" onclick="nextPage(0)">Ulang 💕</button>
+  </div>
+
+  </div>
+  </div>
+
+  
+
+  <script src="script.js"></script>
+</body>
+  </html>
